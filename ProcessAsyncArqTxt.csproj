@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyTitle>Processador Assíncrono de Arquivos de Texto</AssemblyTitle>
+    <AssemblyDescription>Aplicação Console para processamento assíncrono de arquivos .txt</AssemblyDescription>
+    <AssemblyCompany>CP4 - C#</AssemblyCompany>
+    <AssemblyProduct>ProcessAsyncArqTxt</AssemblyProduct>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+  </PropertyGroup>
+
+</Project>

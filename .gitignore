@@ -1,0 +1,41 @@
+# Arquivos de build
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.log
+
+# Pasta de export (relatórios gerados)
+export/
+
+# Arquivos do Visual Studio
+.vs/
+*.sln.docstates
+
+# Arquivos de configuração local
+appsettings.Development.json
+appsettings.Local.json
+
+# Arquivos de teste
+TestResults/
+*.testsettings
+
+# Arquivos de cobertura
+*.coverage
+*.coveragexml
+
+# Arquivos de dependências
+packages/
+*.nupkg
+
+# Arquivos do sistema
+Thumbs.db
+.DS_Store

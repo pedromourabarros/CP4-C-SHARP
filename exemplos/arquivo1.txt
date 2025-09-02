@@ -1,0 +1,10 @@
+Este é o primeiro arquivo de exemplo para testar a aplicação.
+Ele contém várias linhas de texto para demonstrar o funcionamento.
+Cada linha será contada individualmente pelo processador.
+As palavras também serão contadas automaticamente.
+Este arquivo tem exatamente 5 linhas de texto.
+Cada palavra é separada por espaços e será contabilizada.
+A aplicação deve contar corretamente linhas e palavras.
+O processamento será feito de forma assíncrona.
+Isso garante que o console permaneça responsivo.
+O resultado será incluído no relatório final.

@@ -1,0 +1,12 @@
+Terceiro arquivo para demonstração.
+Conteúdo variado com diferentes tipos de texto.
+Palavras com acentos: ação, coração, informação.
+Números misturados: 123, 456, 789.
+Símbolos especiais: @#$%&*().
+Linhas vazias serão contadas corretamente.
+
+A aplicação deve lidar com todos esses casos.
+Processamento robusto e confiável.
+Resultados precisos e detalhados.
+Relatório completo e organizado.
+Teste de funcionalidade completa.
