@@ -1,4 +1,4 @@
-# Processador Assíncrono de Arquivos de Texto
+# Processamento assíncrono de arquivos de texto em C#
 
 ## Sobre o Projeto
 
